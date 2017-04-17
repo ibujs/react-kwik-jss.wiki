@@ -54,7 +54,7 @@ export class Test extends React.Component {
   }
 
   render() {
-    const myClasses = classes(context, myAwesomeStyleSheet);
+    const myClasses = classes(this.context, myAwesomeStyleSheet);
     return (
       <div className={myClasses.root}>
         <p className={myClasses.test}>Hello!</p>
